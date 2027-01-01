@@ -15,6 +15,12 @@
   <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&amp;logo=openstreetmap&amp;logoColor=white" alt="OpenStreetMap" />
 </p>
 
+## Android download
+
+[Download WayPoint 1.1.0](https://shadowprotectors.harimuthuganesh.me/project.html?id=waypoint) for Android 7.0 or later. The [signed APK and SHA-256 checksum](https://github.com/Shadow-Protectors/Shadow-Protectors.github.io/releases/tag/waypoint-v1.1.0) are available on GitHub.
+
+If you installed the debug preview, record your saved destinations before uninstalling it. Android requires a fresh installation because the release uses a different signing key.
+
 ## The problem
 
 A passenger can miss a stop while sleeping, listening to music, or travelling through an unfamiliar area. A clock alarm is only an estimate: traffic and unexpected delays change when the destination will actually be near. Checking a map throughout the journey takes attention and makes it harder to rest.
